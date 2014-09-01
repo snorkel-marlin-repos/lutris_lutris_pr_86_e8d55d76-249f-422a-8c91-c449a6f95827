@@ -1,0 +1,15 @@
+/data/ui/LutrisWindow.ui~
+nbproject
+build
+.project
+.pydevproject
+.settings
+.ropeproject
+tags
+.ropeproject
+*.pyc
+PYSMELLTAGS
+lutris.e4p
+.coverage
+tests/fixtures/pga.db
+tests/coverage/*
